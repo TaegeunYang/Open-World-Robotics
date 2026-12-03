@@ -1,6 +1,0 @@
-__pycache__/
-*.py[cod]
-*$py.class
-retrieval_log_*.txt
-features/
-graph/
